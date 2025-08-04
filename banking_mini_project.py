@@ -42,6 +42,7 @@ def deposit_money(amount):
 
 def withdraw_money(amount):
     global balance
+    global messsage
     balance = balance - amount
     str_amount = str(amount)
     print("Amount Withdrawal Successfully :",amount)
@@ -114,3 +115,4 @@ while True:
         
     
           
+
